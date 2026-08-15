@@ -1,0 +1,16 @@
+{
+  "build": {
+    "preview": {
+      "credentialsSource": "local",
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "production": {
+      "credentialsSource": "local",
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}

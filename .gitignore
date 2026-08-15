@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+android/app/build/
+android/.gradle/
+android/app/debug.keystore
+*.apk
+*.aab
+.env
+credentials.json
+credentials/*.jks
